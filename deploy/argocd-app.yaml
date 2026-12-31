@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/LIKELION-CLD09/CICD-Lab-HongSeongWoo.git
+    repoURL: https://github.com/Maven7098/CICD-Lab-HongSeongWoo.git
     targetRevision: main
     path: deploy/gitops
   destination:
